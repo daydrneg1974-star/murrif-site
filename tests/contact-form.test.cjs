@@ -176,7 +176,7 @@ test('Configured recipient agrees with the public email contact', () => {
   assert(contact, 'Public email contact must be present');
   const configuredRecipient = setup().configuredRecipient;
   // Preserve the original configuration check; simulated drafts use example.invalid.
-  assert.equal(configuredRecipient, 'daydrneg1974@gmail.com');
+  assert.equal(configuredRecipient, 'rifkat.muravlev@mail.ru');
   assert.equal(configuredRecipient, contact[1]);
 });
 
